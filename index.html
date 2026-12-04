@@ -1,680 +1,204 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
 <head>
-	<title>Shivam Baliyan Portfolio</title>
-	<meta charset="utf-8">
-	<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-
-	<link href="https://fonts.googleapis.com/css?family=Poppins:100,200,300,400,500,600,700,800,900" rel="stylesheet">
-
-	<link rel="stylesheet" href="css/open-iconic-bootstrap.min.css">
-	<link rel="stylesheet" href="css/animate.css">
-
-	<link rel="stylesheet" href="css/owl.carousel.min.css">
-	<link rel="stylesheet" href="css/owl.theme.default.min.css">
-	<link rel="stylesheet" href="css/magnific-popup.css">
-
-	<link rel="stylesheet" href="css/aos.css">
-
-	<link rel="stylesheet" href="css/ionicons.min.css">
-
-	<link rel="stylesheet" href="css/flaticon.css">
-	<link rel="stylesheet" href="css/icomoon.css">
-	<link rel="stylesheet" href="css/style.css">
-
-
-
-	<style>
-		/*======================================
-//--//-->   ABOUT
-======================================*/
-
-		.about-mf .box-shadow-full {
-			padding-top: 4rem;
-			padding-bottom: 4rem;
-		}
-
-		.about-mf .about-img {
-			margin-bottom: 2rem;
-		}
-
-		.about-mf .about-img img {
-			margin-left: 10px;
-		}
-
-
-		.skill-mf .progress {
-			/* background-color: #cde1f8; */
-			margin: .5rem 0 1.2rem 0;
-			border-radius: 0;
-			height: .7rem;
-		}
-
-		.skill-mf .progress .progress-bar {
-			height: .7rem;
-			background-color: #ffbd39;
-		}
-
-
-		/* Animation styles */
-		#typing-animation {
-			position: relative;
-			font-size: 30px;
-			font-weight: bold;
-			color: rgb(255, 255, 255);
-			overflow: hidden;
-			white-space: nowrap;
-			animation: typing 3s steps(20, end) infinite;
-		}
-
-		#typing-animation:before {
-			content: "";
-			/* position: absolute; */
-			top: 0;
-			left: 0;
-			width: 0;
-			height: 100%;
-			background-color: #ccc;
-			animation: typing-cursor 0.5s ease-in-out infinite;
-		}
-
-		@keyframes typing {
-			from {
-				width: 0;
-			}
-
-			to {
-				width: 100%;
-			}
-		}
-
-		@keyframes typing-cursor {
-			from {
-				width: 5px;
-			}
-
-			to {
-				width: 0;
-			}
-		}
-
-
-		/* project image zoom effect */
-
-		.zoom-effect {
-			overflow: hidden;
-			transition: transform 0.3s ease-out;
-		}
-
-		.zoom-effect:hover {
-			transform: scale(1.1);
-		}
-	</style>
-
-
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090d18">
+  <meta name="description" content="Shivam Baliyan — Data Analyst specializing in Power BI, SQL, business intelligence, telecom analytics and reporting automation.">
+  <meta property="og:title" content="Shivam Baliyan | Data & Business Analytics">
+  <meta property="og:description" content="Turning complex data into clear business decisions through analytics, BI and automation.">
+  <title>Shivam Baliyan | Data & Business Analytics</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#090d18;--panel:#101827;--panel2:#131e30;--line:rgba(148,163,184,.16);--text:#edf2fb;--muted:#9aa9bf;--accent:#8b9cff;--cyan:#64d8d0;--max:1160px}
+    *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:86px}body{margin:0;background:radial-gradient(ellipse at 78% 0%,rgba(74,94,180,.16),transparent 34%),var(--bg);color:var(--text);font-family:Manrope, sans-serif;line-height:1.7}a{color:inherit;text-decoration:none}button{font:inherit}.wrap{width:min(var(--max),calc(100% - 44px));margin:auto}.mono,.eyebrow,.tag,.nav-label{font-family:"DM Mono",monospace}.mono,.eyebrow{letter-spacing:.12em;text-transform:uppercase;color:var(--cyan);font-size:.74rem}.nav{position:sticky;top:0;z-index:20;background:rgba(9,13,24,.82);backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}.nav-inner{height:76px;display:flex;align-items:center;justify-content:space-between}.brand{font-weight:800;letter-spacing:-.04em;font-size:1.12rem}.brand span{color:var(--accent)}.nav-links{display:flex;align-items:center;gap:28px;color:var(--muted);font-size:.87rem}.nav-links a:hover{color:var(--text)}.nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;border:1px solid var(--line);border-radius:9px;padding:11px 17px;font-weight:700;font-size:.87rem;transition:.2s}.nav-cta,.btn-primary{background:linear-gradient(120deg,#8294ff,#65cfcf);color:#08101c;border:0}.btn:hover,.nav-cta:hover{transform:translateY(-2px);filter:brightness(1.08)}.menu{display:none;background:none;color:var(--text);border:1px solid var(--line);border-radius:8px;padding:8px 11px}.hero{padding:108px 0 92px;position:relative;overflow:hidden}.hero:after{content:"";position:absolute;width:440px;height:440px;border:1px solid rgba(139,156,255,.12);border-radius:50%;right:-160px;top:30px;box-shadow:0 0 0 45px rgba(139,156,255,.025),0 0 0 90px rgba(139,156,255,.02);pointer-events:none}.hero-grid{display:grid;grid-template-columns:1.35fr .65fr;gap:50px;align-items:center;position:relative;z-index:1}.hero h1{font-size:clamp(2.8rem,6.5vw,5.6rem);line-height:1.04;letter-spacing:-.07em;margin:20px 0}.hero h1 span{background:linear-gradient(100deg,#aab5ff,#65d8d0);-webkit-background-clip:text;background-clip:text;color:transparent}.hero-copy{max-width:680px;color:var(--muted);font-size:1.08rem}.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}.hero-meta{display:flex;gap:24px;flex-wrap:wrap;margin-top:36px;color:var(--muted);font-size:.83rem}.hero-meta span:before{content:"";display:inline-block;width:7px;height:7px;background:var(--cyan);border-radius:50%;margin:0 9px 1px 0}.profile-card{background:linear-gradient(145deg,rgba(19,30,48,.95),rgba(12,19,33,.92));border:1px solid var(--line);border-radius:18px;padding:26px;box-shadow:0 24px 80px rgba(0,0,0,.25)}.avatar{width:76px;height:76px;border-radius:20px;background:linear-gradient(140deg,#8294ff,#64d8d0);display:grid;place-items:center;color:#07101d;font-size:1.7rem;font-weight:800;letter-spacing:-.08em}.profile-card h3{margin:18px 0 3px}.profile-card p{margin:0;color:var(--muted);font-size:.88rem}.profile-line{height:1px;background:var(--line);margin:22px 0}.profile-stat{display:flex;justify-content:space-between;gap:15px;padding:7px 0;font-size:.84rem}.profile-stat span:first-child{color:var(--muted)}section{padding:82px 0;border-top:1px solid var(--line)}.section-head{display:flex;align-items:end;justify-content:space-between;gap:20px;margin-bottom:34px}.section-head h2{font-size:clamp(1.9rem,4vw,2.8rem);letter-spacing:-.06em;margin:7px 0 0}.section-desc{color:var(--muted);max-width:520px;margin:0}.about-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:22px}.panel{background:linear-gradient(145deg,var(--panel),#0d1422);border:1px solid var(--line);border-radius:15px;padding:26px}.panel p{color:var(--muted);margin:0}.focus-list{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:22px}.focus-item{background:var(--panel2);border:1px solid var(--line);border-radius:10px;padding:13px;font-size:.86rem}.focus-item b{display:block;color:var(--text);margin-bottom:3px}.focus-item span{color:var(--muted);font-size:.78rem}.skill-groups{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.skill-group h3{font-size:1rem;margin:0 0 15px}.tags{display:flex;flex-wrap:wrap;gap:8px}.tag{font-size:.72rem;color:#c8d3e6;border:1px solid rgba(139,156,255,.2);background:rgba(139,156,255,.07);padding:7px 10px;border-radius:7px;letter-spacing:0}.timeline{display:grid;grid-template-columns:1fr 1fr;gap:18px}.role{position:relative}.role-top{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}.role h3{margin:0;font-size:1.12rem}.role .company{color:var(--cyan);font-size:.9rem;margin-top:4px}.date{font-family:"DM Mono",monospace;color:var(--muted);font-size:.72rem}.role ul{padding-left:19px;color:var(--muted);font-size:.88rem;margin:18px 0 0}.role li{padding:4px 0}.projects{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}.project{display:flex;flex-direction:column;min-height:250px;transition:.2s}.project:hover{transform:translateY(-4px);border-color:rgba(139,156,255,.42)}.project-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:18px}.project-icon{width:42px;height:42px;border-radius:12px;display:grid;place-items:center;background:rgba(139,156,255,.12);color:var(--accent);font-size:1.2rem}.project h3{margin:0 0 8px;font-size:1.1rem}.project p{font-size:.86rem;color:var(--muted);margin:0 0 18px}.project .tags{margin-top:auto}.project-link{color:var(--cyan);font-size:.82rem;font-weight:700;margin-top:18px;display:inline-flex;gap:8px}.certs{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}.cert{display:flex;justify-content:space-between;align-items:center;gap:15px}.cert h3{font-size:.95rem;margin:0 0 4px}.cert p{font-size:.8rem;color:var(--muted);margin:0}.cert a{color:var(--cyan);font-size:.8rem;white-space:nowrap}.learning{border-style:dashed}.contact{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:stretch}.contact-card h3{font-size:1.5rem;letter-spacing:-.04em;margin:0 0 10px}.contact-card p{color:var(--muted)}.contact-links{display:grid;gap:12px}.contact-link{padding:15px 17px;border:1px solid var(--line);border-radius:10px;background:var(--panel);display:flex;justify-content:space-between;gap:15px;font-size:.88rem}.contact-link span:first-child{color:var(--muted)}.contact-link:hover{border-color:var(--accent)}footer{padding:28px 0;color:var(--muted);font-size:.78rem}.footer-inner{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}.reveal{opacity:0;transform:translateY(15px);transition:opacity .6s,transform .6s}.reveal.visible{opacity:1;transform:none}.note{font-size:.76rem;color:var(--muted);margin-top:15px}
+    @media(max-width:800px){.hero-grid,.about-grid,.contact{grid-template-columns:1fr}.hero{padding:78px 0 65px}.hero:after{opacity:.4}.skill-groups{grid-template-columns:1fr 1fr}.timeline{grid-template-columns:1fr}.nav-links{display:none;position:absolute;top:76px;left:0;right:0;background:#0d1422;padding:18px 22px 24px;flex-direction:column;align-items:flex-start;border-bottom:1px solid var(--line)}.nav-links.open{display:flex}.menu{display:block}.nav-cta{display:none}}
+    @media(max-width:560px){.wrap{width:min(100% - 30px,var(--max))}.hero h1{font-size:2.9rem}.skill-groups,.projects,.certs,.focus-list{grid-template-columns:1fr}.section-head{display:block}.section-desc{margin-top:12px}.panel{padding:21px}.hero-meta{gap:12px}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation-duration:.01ms!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none}}
+  </style>
 </head>
-
-<body data-spy="scroll" data-target=".site-navbar-target" data-offset="300">
-
-
-	<nav class="navbar navbar-expand-lg navbar-dark ftco_navbar ftco-navbar-light site-navbar-target" id="ftco-navbar">
-		<div class="container">
-			<a class="navbar-brand" href="index.html">Shivam Baliyan</a>
-			<button class="navbar-toggler js-fh5co-nav-toggle fh5co-nav-toggle" type="button" data-toggle="collapse"
-				data-target="#ftco-nav" aria-controls="ftco-nav" aria-expanded="false" aria-label="Toggle navigation">
-				<span class="oi oi-menu"></span> Menu
-			</button>
-
-			<div class="collapse navbar-collapse" id="ftco-nav">
-				<ul class="navbar-nav nav ml-auto">
-					<li class="nav-item"><a href="#home-section" class="nav-link"><span>Home</span></a></li>
-					<li class="nav-item"><a href="#about-section" class="nav-link"><span>About</span></a></li>
-					<li class="nav-item"><a href="#resume-section" class="nav-link"><span>Resume</span></a></li>
-					<li class="nav-item"><a href="#project-section" class="nav-link"><span>Projects</span></a></li>
-					<li class="nav-item"><a href="#contact-section" class="nav-link"><span>Contact</span></a></li>
-				</ul>
-			</div>
-		</div>
-	</nav>
-	<section id="home-section" class="hero">
-		<div class="home-slider  owl-carousel">
-			<div class="slider-item ">
-				<div class="overlay"></div>
-				<div class="container">
-					<div class="row d-md-flex no-gutters slider-text align-items-end justify-content-end"
-						data-scrollax-parent="true">
-						<div class="one-third js-fullheight order-md-last img"
-							style="background-image:url(images/me/img\ 2.png);">
-							<div class="overlay"></div>
-						</div>
-						<div class="one-forth d-flex  align-items-center ftco-animate"
-							data-scrollax=" properties: { translateY: '70%' }">
-							<div class="text">
-								<span class="subheading">Hello!</span>
-								<h1 class="mb-4 mt-3">I'm <span>Shivam Baliyan</span></h1>
-
-								<!-- Element to contain animated typing -->
-								<span id="typing-animation"></span>
-
-								<script>
-
-									// Initialize the typing animation
-									const typingAnimationElement = document.getElementById('typing-animation');
-
-									// Create an array of typing text
-									const typingTexts = [
-										'Data Analyst  ',
-									
-									];
-
-									// Create a function to display the typing animation for a given text
-									function playTypingAnimation(text) {
-										// Loop through each character and add it to the element
-										for (let i = 0; i < text.length; i++) {
-											setTimeout(() => {
-												typingAnimationElement.textContent += text[i];
-											}, i * 200); // Increase the delay to slow down the typing animation
-										}
-
-										// Once the animation is complete, reset the text and start over
-										setTimeout(() => {
-											typingAnimationElement.textContent = '';
-											playTypingAnimation(typingTexts[(typingTexts.indexOf(text) + 1) % typingTexts.length]);
-										}, text.length * 200);
-									}
-
-									// Start the typing animation loop
-									playTypingAnimation(typingTexts[0]);
-
-								</script>
-
-								<br>
-								<br>
-								<h2>Data Analyst</h2>
-								<!-- <h2 class="d-flex" style="margin-bottom: 0">With over 5 years of experience</h2> -->
-								<!-- <br> -->
-								
-									<a href="https://github.com/shivambaliyan-sudo"
-										class="btn btn-white btn-outline-white py-3 px-4">My works</a>
-								</p>
-							</div>
-						</div>
-					</div>
-				</div>
-			</div>
-		</div>
-	</section>
-
-
-
-	<section class="ftco-about img ftco-section ftco-no-pb" id="about-section">
-		<div class="container">
-			<div class="row">
-				<div class="row d-flex align-items-stretch">
-					<!-- <div class="row d-flex"> -->
-					<div class="col-md-6 col-lg-5 d-flex">
-						<div class="img-about img d-flex align-items-stretch">
-							<div class="overlay">
-								<div class="row">
-									<div class="col-sm-6 col-md-5">
-										<div class="about-img">
-											<img src="images/me/img4.jpg" class="img-fluid rounded b-shadow-a" alt="">
-										</div>
-									</div>
-									<!-- Details next to profile image -->
-									<div class="col-sm-6 col-md-7">
-										<div class="about-info">
-											<p><span class="title-s">Name: </span> <span>Shivam Baliyan</span></p>
-											<p><span class="title-s">Job Role: </span> <span>Data Analyst</span></p>
-											<p><span class="title-s">Experience: </span> <span>up to 1 year</span></p>
-											<p><span class="title-s">Address: </span> <span>Noida, India</span></p>
-										</div>
-									</div>
-								</div>
-
-								<div class="skill-mf">
-									<p class="title-s">Skills</p>
-									<span>SQL</span> <span class="pull-right">70%</span>	
-									<div class="progress">
-										<div class="progress-bar" role="progressbar" style="width: 70%;"
-											aria-valuenow="95" aria-valuemin="0" aria-valuemax="100"></div>
-									</div>
-                                    <span>Power BI</span> <span class="pull-right">70%</span>
-									<div class="progress">
-										<div class="progress-bar" role="progressbar" style="width: 70%"
-											aria-valuenow="80" aria-valuemin="0" aria-valuemax="100"></div>
-									</div>
-
-									<span>PYTHON</span> <span class="pull-right">60%</span>
-									<div class="progress">
-										<div class="progress-bar" role="progressbar" style="width: 60%"
-											aria-valuenow="85" aria-valuemin="0" aria-valuemax="100"></div>
-									</div>
-
-									<span>Data Visualization</span> <span class="pull-right">80%</span>
-									<div class="progress">
-										<div class="progress-bar" role="progressbar" style="width: 80%"
-											aria-valuenow="90" aria-valuemin="0" aria-valuemax="100"></div>
-									</div>
-
-									<span>Advance Excel</span> <span class="pull-right">75%</span>
-									<div class="progress">
-										<div class="progress-bar" role="progressbar" style="width: 75%"
-											aria-valuenow="85" aria-valuemin="0" aria-valuemax="100"></div>
-									</div>
-
-									<span>Statistical Analysis</span> <span class="pull-right">70%</span>
-									<div class="progress">
-										<div class="progress-bar" role="progressbar" style="width: 70%"
-											aria-valuenow="85" aria-valuemin="0" aria-valuemax="100"></div>
-									</div>
-
-									
-								</div>
-							</div>
-						</div>
-					</div>
-
-					<div class="col-md-6 col-lg-7 pl-lg-5 pb-5">
-						<div class="row justify-content-start pb-3">
-							<div class="col-md-12 heading-section ftco-animate">
-
-								<h1 class="big">About</h1>
-								<h2 class="mb-4">About Me</h2>
-
-								<p>With upto 1 year of comprehensive experience in the field of data science &
-									analytics, accompanied by a bachelor's degree in engineering.
-									Proficient in data analysis, statistical analysis, hypothesis testing, customer
-									behaviour analysis, &amp; machine learning.
-									Demonstrated success in leading impactful projects and providing effective
-									mentorship.</p>
-								<ul class="about-info mt-4 px-md-0 px-2">
-									<li class="d-flex"><span>Profile:</span> <span>Data Analyst &amp; Analytics</span>
-									</li>
-									<li class="d-flex"><span>Domain:</span> <span>Retail, Telecom, Ecommerce &amp;
-											Digital Marketing</span></li>
-									<li class="d-flex"><span>Education:</span> <span>Bachelor of Engineering</span></li>
-									<li class="d-flex"><span>Language:</span> <span>English, Hindi</span></li>
-									<li class="d-flex"><span>BI Tools:</span> <span>Microsoft Power BI, Looker &amp;
-											Tableau</span></li>
-									<li class="d-flex"><span>Other Skills:</span> <span>Cloud, Advanced Excel, Git,
-											JIRA, Google Analytics &amp; SEO</span></li>
-									<li class="d-flex"><span>Interest:</span> <span>Traveling</span></li>
-
-								</ul>
-							</div>
-						</div>
-
-
-						<div class="counter-wrap ftco-animate d-flex mt-md-3">
-							<div class="text">
-								<p class="mb-4">
-									<span class="number" data-number="30">0</span> <span>+</span>
-									<span>&nbsp; Projects completed</span>
-								</p>
-								<p><a href="https://www.linkedin.com/in/shivambaliyan7455/"
-										class="btn btn-primary py-3 px-3">LinkedIn</a></p>
-							</div>
-						</div>
-					</div>
-				</div>
-			</div>
-		</div>
-	</section>
-
-
-
-
-	<section class="ftco-section ftco-no-pb" id="resume-section">
-		<div class="container">
-			<div class="row justify-content-center pb-5">
-				<div class="col-md-10 heading-section text-center ftco-animate">
-					<h1 class="big big-2">Resume</h1>
-					<h2 class="mb-4">Resume</h2>
-					<p>Seasoned Data Analyst up to 1 year of experience driving business strategies through
-						data-driven insights. Proven expertise in data science, statistical analysis, machine learning
-						algorithms and project management.</p>
-				</div>
-			</div>
-
-			<div class="row">
-				<h1 class="big-4">Experience</h1>
-				<div class="underline"></div>
-			</div>
-			<br>
-
-			<div class="row">
-				<div class="col-md-6">
-					<div class="resume-wrap ftco-animate">
-						<span class="date">2024-Present</span>
-						<h2>Data Analyst</h2>
-						<span class="position">Mcarbon</span>
-						<p class="mt-4">Mcarbon, a leading Telco & Enterprise company with over 1k+ professionals
-							globally. It's a part of Gmobi International.
-						<ul>
-							<li>Analysed ad campaigns, clickstream, and customer surveys data, identified an increasing
-								demand and launched a strategic product line.</li>
-							<li>Developed time series forecasting models to predict sales and optimize marketing
-								budgets, got model performance of 92%.</li>
-							<li>Designed and executed A/B tests, performed rigorous statistical analysis. Led to 20% MoM
-								increase in the conversion rate.</li>
-						</ul>
-						</p>
-					</div>
-
-				</div>
-
-				
-
-				</div>
-			</div>
-
-			<br>
-			<br>
-
-			<div class="row">
-				<h1 class="big-4">Education</h1>
-				<div class="underline"></div>
-			</div>
-			<br>
-
-			<div class="row">
-				<div class="col-md-6">
-					<div class="resume-wrap ftco-animate">
-						<span class="date">2020-2024</span>
-						<h2>Bachelor of Engineering</h2>
-						<span class="position">Dr. APJ Abdul Kalam Technical University</span>
-						<p class="mt-4">Grade: First class distinction.</p>
-					</div>
-				</div>
-
-				<div class="col-md-6">
-					<div class="resume-wrap ftco-animate">
-						<span class="date">2019-2020</span>
-						<h2>Higher Secondary School</h2>
-						<span class="position">Gyaan Deep Public School</span>
-						<p class="mt-4">Grade: First class distinction.</p>
-					</div>
-				</div>
-			</div>
-
-			<div class="row justify-content-center mt-5">
-				<div class="col-md-6 text-center ftco-animate">
-					<p><a href="https://drive.google.com/file/d/1w64txZLnxvY-LLyn_y1FJUUiK24IudmZ/view?usp=sharing">Download CV</a></p>
-				</div>
-			</div>
-		</div>
-	</section>
-
-
-
-	<section class="ftco-section" id="project-section">
-		<div class="container">
-			<div class="row justify-content-center mb-5 pb-5">
-				<div class="col-md-7 heading-section text-center ftco-animate">
-					<h1 class="big big-2">Projects</h1>
-					<h2 class="mb-4">Projects</h2>
-					<p>Below are the sample Data Analytics projects on SQL, Python, Power BI & ML.</p>
-				</div>
-			</div>
-			<div class="row d-flex">
-				<div class="col-md-4 d-flex ftco-animate">
-					<div class="blog-entry justify-content-end">
-						<a href="https://github.com/shivambaliyan-sudo/Broker-Stats-and-Class-Stats-Industry-based-project.git"
-							class="block-20 zoom-effect" style="background-image: url('images/proj_1.jpg');">
-						</a>
-						<div class="text mt-3 float-right d-block">
-
-							<h3 class="heading"><a
-									href="https://github.com/shivambaliyan-sudo/Broker-Stats-and-Class-Stats-Industry-based-project.git">Broker and Class Stats Data Analysis using SQL, Excel, Power BI </a></h3>
-							<p>Analyzed Broker and Class stats data using advanced Excel, SQL queires to identify gaps and increase the
-								business growth.</p>
-						</div>
-					</div>
-				</div>
-				<div class="col-md-4 d-flex ftco-animate">
-					<div class="blog-entry justify-content-end">
-						<a href="https://github.com/shivambaliyan-sudo/FIFA-WORLD-CUP-POWER-BI.git"
-							class="block-20 zoom-effect" style="background-image: url('images/shivam_baliyan_fifa_world_cup_2f3b751f-ac01-4f36-9390-66a564869ba1.png');">
-						</a>
-						<div class="text mt-3 float-right d-block">
-
-							<h3 class="heading"><a
-									href="https://github.com/shivambaliyan-sudo/FIFA-WORLD-CUP-POWER-BI.git">FIFA World Cup Analysis, Analyzing FIFA world cup Records</a></h3>
-							<p>Performed exploratory data analysis on FIFA World Cup data using Python to improve the
-								performance.</p>
-						</div>
-					</div>
-				</div>
-				<div class="col-md-4 d-flex ftco-animate">
-					<div class="blog-entry">
-						<a href="https://github.com/shivambaliyan-sudo/Coffee-Sales-Analysis-Dashboard-Excel.git"
-							class="block-20 zoom-effect" style="background-image: url('images/proj_3.jpg');">
-						</a>
-						<div class="text mt-3 float-right d-block">
-
-							<h3 class="heading"><a
-									href="https://github.com/shivambaliyan-sudo/Coffee-Sales-Analysis-Dashboard-Excel">Power
-									BI Coffee Sales dashboard Project for Beginners</a></h3>
-							<p>Designed a power bi dashboard for coffee Store to track and analyze the online & Offline sales data
-								acorss India.</p>
-						</div>
-					</div>
-				</div>
-			</div>
-			<br>
-			<!-- added justify-content-center to center align the last two projects -->
-			<div class="row d-flex justify-content-center">
-				<div class="col-md-4 d-flex ftco-animate">
-					<div class="blog-entry justify-content-end">
-						<a href="https://github.com/shivambaliyan-sudo/HR-Analysis-Dashboard--Power-Bi.git"
-							class="block-20 zoom-effect" style="background-image: url('images/proj_4.jpg');">
-						</a>
-						<div class="text mt-3 float-right d-block">
-
-							<h3 class="heading"><a
-									href="https://github.com/shivambaliyan-sudo/HR-Analysis-Dashboard--Power-Bi">HR Analysis-
-									HR Helping Dashboard</a></h3>
-							<p>Used SQL, Excel, Power BI to analyze the HR data and created a dashboard to track the
-								series analysis.</p>
-						</div>
-					</div>
-				</div>
-				<div class="col-md-4 d-flex ftco-animate">
-					<div class="blog-entry justify-content-end">
-						<a href="https://github.com/shivambaliyan-sudo/Power-bi-Dynamic-Reports.git"
-							class="block-20 zoom-effect" style="background-image: url('images/proj_5.jpg');">
-						</a>
-						<div class="text mt-3 float-right d-block">
-
-							<h3 class="heading"><a
-									href="https://github.com/shivambaliyan-sudo/Power-bi-Dynamic-Reports.git">DND Dashboard using BI model</a></h3>
-							<p>Developed a model to give various insights of DND(Do Not Service) &amp; services
-								on target customer groups.</p>
-						</div>
-					</div>
-				</div>
-			</div>
-		</div>
-	</section>
-
-	<section class="ftco-section ftco-no-pt ftco-no-pb ftco-counter img" id="section-counter">
-		<div class="container">
-			<div class="row d-md-flex align-items-center">
-				<div class="col-md d-flex justify-content-center counter-wrap ftco-animate">
-					<div class="block-18">
-						<div class="text">
-							<strong class="number" data-number="20">0</strong>
-							<span>Achievements</span>
-						</div>
-					</div>
-				</div>
-				<div class="col-md d-flex justify-content-center counter-wrap ftco-animate">
-					<div class="block-18">
-						<div class="text">
-							<strong class="number" data-number="15">0</strong>
-							<span>Projects</span>
-						</div>
-					</div>
-				</div>
-				<div class="col-md d-flex justify-content-center counter-wrap ftco-animate">
-					<div class="block-18">
-						<div class="text">
-							<strong class="number" data-number="20">0</strong>
-							<span>Client Meetings</span>
-						</div>
-					</div>
-				</div>
-				<div class="col-md d-flex justify-content-center counter-wrap ftco-animate">
-					<div class="block-18">
-						<div class="text">
-							<strong class="number" data-number="500">0</strong>
-							<span>Cups of coffee</span>
-						</div>
-					</div>
-				</div>
-			</div>
-		</div>
-
-		<div class="ftco-section ftco-hireme img margin-top" style="background-image: url(images/bg_1.jpg)">
-			<!-- <div class="container"> -->
-			<div class="row justify-content-center">
-				<div class="col-md-7 ftco-animate text-center">
-					<h2>More projects on<span> Github </span> </h2>
-					<div class="heading">
-						<h4> I love to solve business problems &amp; uncover hidden data stories </h4>
-						<br>
-						<p><a href="https://github.com/shivambaliyan-sudo" class="btn btn-primary py-3 px-5">GitHub</a></p>
-					</div>
-				</div>
-			</div>
-			<!-- </div> -->
-		</div>
-	</section>
-
-
-
-	<section class="ftco-section contact-section ftco-no-pb" id="contact-section">
-		<div class="container">
-			<div class="row justify-content-center mb-5 pb-3">
-				<div class="col-md-7 heading-section text-center ftco-animate">
-					<h1 class="big big-2">Contact</h1>
-					<h2 class="mb-4">Contact Me</h2>
-					<p>Below are the details to reach out to me!</p>
-				</div>
-			</div>
-
-			<div class="row d-flex contact-info mb-5">
-				<div class="col-md-6 col-lg-3 d-flex ftco-animate">
-					<div class="align-self-stretch box p-4 text-center">
-						<div class="icon d-flex align-items-center justify-content-center">
-							<span class="icon-map-signs"></span>
-						</div>
-						<h3 class="mb-4">Address</h3>
-						<p>Noida, India</p>
-					</div>
-				</div>
-				<div class="col-md-6 col-lg-3 d-flex ftco-animate">
-					<div class="align-self-stretch box p-4 text-center">
-						<div class="icon d-flex align-items-center justify-content-center">
-							<span class="icon-phone2"></span>
-						</div>
-						<h3 class="mb-4">Contact Number</h3>
-						<p><a href="tel://0101010101">+91 7455076928</a></p>
-					</div>
-				</div>
-				<div class="col-md-6 col-lg-3 d-flex ftco-animate">
-					<div class="align-self-stretch box p-4 text-center">
-						<div class="icon d-flex align-items-center justify-content-center">
-							<span class="icon-paper-plane"></span>
-						</div>
-						<h3 class="mb-4">Email Address</h3>
-						<p><a href="mailto:info@yoursite.com">shivam.baliyan@gmail.com</a></p>
-					</div>
-				</div>
-				<div class="col-md-6 col-lg-3 d-flex ftco-animate">
-					<div class="align-self-stretch box p-4 text-center">
-						<div class="icon d-flex align-items-center justify-content-center">
-							<span class="icon-globe"></span>
-						</div>
-						<h3 class="mb-4">Download Resume</h3>
-						<p><a href="https://drive.google.com/file/d/1w64txZLnxvY-LLyn_y1FJUUiK24IudmZ/view?usp=sharing">resumelink</a></p>
-					</div>
-				</div>
-
-				<div class="container">
-					<br>
-					<br>
-					<div class="row justify-content-center">
-						<div class="col-md-7 ftco-animate text-center">
-							<h2>Have a<span> Question? </span> <a href="https://forms.gle/6MNLKy12jCPx8vef7"
-									class="btn btn-primary py-3 px-5">Click Here</a> </h2>
-						</div>
-					</div>
-					<br>
-					<ul class="ftco-footer-social list-unstyled d-flex justify-content-center align-items-center mb-0">
-						<li class="ftco-animate normal-txt">Find me on </li>
-						<li class="ftco-animate"><a href="https://www.youtube.com/@sankesoln"><span
-									class="icon-youtube"></span></a></li>
-						<li class="ftco-animate"><a href="https://www.linkedin.com/in/shivambaliyan7455/"><span
-									class="icon-linkedin"></span></a></li>
-						<li class="ftco-animate"><a href="https://threads.com/iamshivambaliyan"><span
-									class="icon-twitter"></span></a></li>
-						<!-- <li class="ftco-animate"><a href=""><span
-									class="icon-facebook"></span></a></li> -->
-						<li class="ftco-animate"><a href="https://www.instagram.com/iamshivambaliyan/"><span
-									class="icon-instagram"></span></a></li>
-					</ul>
-					<br>
-				</div>
-			</div>
-	</section>
-
-
-
-
-	<footer class="ftco-footer ftco-section">
-		<div class="container">
-			<div class="row">
-				<div class="col-md-12 text-center">
-
-					<p><!-- Link back to Colorlib can't be removed. Template is licensed under CC BY 3.0. -->
-						Copyright &copy;
-						<script>document.write(new Date().getFullYear());</script> All rights reserved | This template
-						is made with <i class="icon-heart color-danger" aria-hidden="true"></i> by <a
-							href="https://colorlib.com" target="_blank">Colorlib</a>
-						<!-- Link back to Colorlib can't be removed. Template is licensed under CC BY 3.0. -->
-					</p>
-				</div>
-			</div>
-		</div>
-	</footer>
-
-
-	<!-- loader -->
-	<div id="ftco-loader" class="show fullscreen"><svg class="circular" width="48px" height="48px">
-			<circle class="path-bg" cx="24" cy="24" r="22" fill="none" stroke-width="4" stroke="#eeeeee" />
-			<circle class="path" cx="24" cy="24" r="22" fill="none" stroke-width="4" stroke-miterlimit="10"
-				stroke="#F96D00" />
-		</svg></div>
-
-
-	<script src="js/jquery.min.js"></script>
-	<script src="js/jquery-migrate-3.0.1.min.js"></script>
-	<script src="js/popper.min.js"></script>
-	<script src="js/bootstrap.min.js"></script>
-	<script src="js/jquery.easing.1.3.js"></script>
-	<script src="js/jquery.waypoints.min.js"></script>
-	<script src="js/jquery.stellar.min.js"></script>
-	<script src="js/owl.carousel.min.js"></script>
-	<script src="js/jquery.magnific-popup.min.js"></script>
-	<script src="js/aos.js"></script>
-	<script src="js/jquery.animateNumber.min.js"></script>
-	<script src="js/scrollax.min.js"></script>
-
-	<script src="js/main.js"></script>
-
+<body>
+<header class="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="#home">shivam<span>.</span></a>
+    <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+      <a href="#about">About</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#certifications">Certifications</a><a href="#contact">Contact</a>
+    </nav>
+    <a class="nav-cta" href="https://www.linkedin.com/in/shivambaliyan7455/" target="_blank" rel="noreferrer">Let's connect ↗</a>
+    <button class="menu" id="menuBtn" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+  </div>
+</header>
+<main>
+  <section class="hero" id="home" style="border:0">
+    <div class="wrap hero-grid">
+      <div class="reveal">
+        <div class="eyebrow">DATA · BUSINESS · INTELLIGENCE</div>
+        <h1>Turning data<br>into <span>decisions.</span></h1>
+        <p class="hero-copy">I'm Shivam Baliyan, a Data Analyst working across business intelligence, telecom analytics and reporting automation. I build reliable reporting solutions that help teams understand performance, investigate issues and act with confidence.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#projects">Explore my work ↘</a>
+          <a class="btn" href="https://github.com/shivambaliyan-sudo" target="_blank" rel="noreferrer">GitHub ↗</a>
+          <a class="btn" href="https://www.linkedin.com/in/shivambaliyan7455/" target="_blank" rel="noreferrer">LinkedIn ↗</a>
+        </div>
+        <div class="hero-meta"><span>Based in Noida, India</span><span>Open to analytics opportunities</span></div>
+      </div>
+      <aside class="profile-card reveal">
+        <div class="avatar">SB</div>
+        <h3>Shivam Baliyan</h3>
+        <p>Data Analyst · BI & Business Analytics</p>
+        <div class="profile-line"></div>
+        <div class="profile-stat"><span>Current role</span><b>Data Analyst</b></div>
+        <div class="profile-stat"><span>Organization</span><b>mCarbon Tech Innovation</b></div>
+        <div class="profile-stat"><span>Core tools</span><b>Power BI · SQL · Excel</b></div>
+        <div class="profile-stat"><span>Focus</span><b>Telecom & Operations</b></div>
+      </aside>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="section-head reveal"><div><div class="eyebrow">01 / ABOUT</div><h2>Analytics with a business lens.</h2></div><p class="section-desc">I enjoy connecting the detail in the data with the decisions teams need to make.</p></div>
+      <div class="about-grid">
+        <div class="panel reveal">
+          <p>I'm a B.Tech graduate and Data Analyst at mCarbon Tech Innovation, working with telecom and enterprise data. My work includes building centralized Power BI dashboards, writing SQL queries, validating data pipelines and automating recurring MIS reports. I collaborate with business and operations stakeholders to define KPIs, investigate anomalies and improve reporting reliability.</p>
+          <p style="margin-top:15px">I'm particularly interested in roles that combine analytical problem-solving, business understanding and practical technology — including Data Analyst, Business Analyst and Power BI / BI Developer opportunities.</p>
+        </div>
+        <div class="panel reveal">
+          <div class="eyebrow">WHAT I BRING</div>
+          <div class="focus-list">
+            <div class="focus-item"><b>Business intelligence</b><span>Dashboards, KPI tracking</span></div>
+            <div class="focus-item"><b>Data analysis</b><span>Trends, variance, root cause</span></div>
+            <div class="focus-item"><b>Data operations</b><span>ETL validation, reconciliation</span></div>
+            <div class="focus-item"><b>Automation</b><span>Recurring MIS and reporting</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="wrap">
+      <div class="section-head reveal"><div><div class="eyebrow">02 / TOOLKIT</div><h2>Skills & technologies.</h2></div><p class="section-desc">Tools and methods used across analytics, reporting and data operations.</p></div>
+      <div class="skill-groups">
+        <div class="panel reveal"><h3>BI & Visualization</h3><div class="tags"><span class="tag">Power BI</span><span class="tag">DAX</span><span class="tag">Power Query</span><span class="tag">Data Modeling</span><span class="tag">Star Schema</span><span class="tag">Dashboard Design</span><span class="tag">KPI Reporting</span></div></div>
+        <div class="panel reveal"><h3>SQL & Databases</h3><div class="tags"><span class="tag">SQL</span><span class="tag">MySQL</span><span class="tag">Joins</span><span class="tag">CTEs</span><span class="tag">Window Functions</span><span class="tag">Data Extraction</span><span class="tag">Reconciliation</span></div></div>
+        <div class="panel reveal"><h3>Data & Automation</h3><div class="tags"><span class="tag">Advanced Excel</span><span class="tag">Python</span><span class="tag">ETL</span><span class="tag">Azure Data Factory</span><span class="tag">Azure Synapse</span><span class="tag">Data Validation</span></div></div>
+        <div class="panel reveal"><h3>Analytics</h3><div class="tags"><span class="tag">Data Cleaning</span><span class="tag">EDA</span><span class="tag">Trend Analysis</span><span class="tag">Variance Analysis</span><span class="tag">Anomaly Detection</span><span class="tag">Root Cause Analysis</span></div></div>
+        <div class="panel reveal"><h3>Business Analysis</h3><div class="tags"><span class="tag">KPI Definition</span><span class="tag">Requirements Gathering</span><span class="tag">Stakeholder Collaboration</span><span class="tag">Process Analysis</span><span class="tag">MIS Reporting</span></div></div>
+        <div class="panel reveal"><h3>Platforms & Workflow</h3><div class="tags"><span class="tag">Power BI Service</span><span class="tag">Microsoft Excel</span><span class="tag">MySQL Workbench</span><span class="tag">DBeaver</span><span class="tag">GitHub</span><span class="tag">Microsoft 365</span></div></div>
+      </div>
+      <p class="note">Skills shown reflect tools and methods from my professional work and learning. I’m continuing to deepen my hands-on capability in Python and advanced analytics.</p>
+    </div>
+  </section>
+
+  <section id="experience">
+    <div class="wrap">
+      <div class="section-head reveal"><div><div class="eyebrow">03 / EXPERIENCE</div><h2>Where I've made an impact.</h2></div><p class="section-desc">Practical analytics work across telecom services, reporting and data operations.</p></div>
+      <div class="timeline">
+        <article class="panel role reveal">
+          <div class="role-top"><div><h3>Data Analyst</h3><div class="company">mCarbon Tech Innovation Pvt. Ltd. · Noida</div></div><span class="date">OCT 2024 — PRESENT</span></div>
+          <ul>
+            <li>Engineered and maintained centralized Power BI dashboards covering 20+ telecom services for unified KPI tracking and operational monitoring.</li>
+            <li>Queried, transformed and analyzed datasets using SQL, MySQL, Python and Advanced Excel to support reporting and business reviews.</li>
+            <li>Investigated KPI fluctuations, data anomalies and reporting discrepancies, coordinating with stakeholders to resolve data issues.</li>
+            <li>Supported Azure Data Factory and Synapse ETL workflows through ingestion validation, reconciliation and refresh monitoring.</li>
+            <li>Automated recurring MIS reporting using SQL, Excel and Power BI, saving more than 3 hours of manual effort daily.</li>
+            <li>Contributed to a SQL-based risk assessment framework that reduced reported financial exposure by 15%.</li>
+          </ul>
+        </article>
+        <article class="panel role reveal">
+          <div class="role-top"><div><h3>Data Analyst Intern</h3><div class="company">mCarbon Tech Innovation</div></div><span class="date">JUL 2024 — SEP 2024</span></div>
+          <ul>
+            <li>Worked with data from 3+ source systems and analyzed datasets containing 100K+ records.</li>
+            <li>Supported data quality reviews, risk analysis and reporting validation across operational datasets.</li>
+            <li>Identified and documented data issues to improve consistency and reliability of analytics outputs.</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <div class="wrap">
+      <div class="section-head reveal"><div><div class="eyebrow">04 / SELECTED WORK</div><h2>Projects & case studies.</h2></div><p class="section-desc">A selection of public portfolio repositories. Professional client dashboards are not shared where access is restricted.</p></div>
+      <div class="projects">
+        <article class="panel project reveal">
+          <div class="project-top"><span class="project-icon">▥</span><span class="date">POWER BI · TELECOM</span></div>
+          <h3>Telecom DND Analytics Dashboard</h3>
+          <p>BI reporting project focused on DND service data, customer-group insights and operational monitoring using a Power BI data model.</p>
+          <div class="tags"><span class="tag">Power BI</span><span class="tag">Data Modeling</span><span class="tag">Telecom</span></div>
+          <a class="project-link" href="https://github.com/shivambaliyan-sudo/Power-bi-Dynamic-Reports" target="_blank" rel="noreferrer">View repository ↗</a>
+        </article>
+        <article class="panel project reveal">
+          <div class="project-top"><span class="project-icon">⌁</span><span class="date">SQL · EXCEL · POWER BI</span></div>
+          <h3>Broker & Class Stats Analysis</h3>
+          <p>Industry-oriented analysis using SQL and Excel to examine broker and class statistics, identify gaps and support business insights.</p>
+          <div class="tags"><span class="tag">SQL</span><span class="tag">Excel</span><span class="tag">Power BI</span></div>
+          <a class="project-link" href="https://github.com/shivambaliyan-sudo/Broker-Stats-and-Class-Stats-Industry-based-project" target="_blank" rel="noreferrer">View repository ↗</a>
+        </article>
+        <article class="panel project reveal">
+          <div class="project-top"><span class="project-icon">◷</span><span class="date">POWER BI · SPORTS</span></div>
+          <h3>FIFA World Cup Analysis</h3>
+          <p>Exploration of FIFA World Cup records and tournament data, presenting historical patterns and insights through analytics.</p>
+          <div class="tags"><span class="tag">Power BI</span><span class="tag">Data Visualization</span><span class="tag">Sports Analytics</span></div>
+          <a class="project-link" href="https://github.com/shivambaliyan-sudo/FIFA-WORLD-CUP-POWER-BI" target="_blank" rel="noreferrer">View repository ↗</a>
+        </article>
+        <article class="panel project reveal">
+          <div class="project-top"><span class="project-icon">▤</span><span class="date">EXCEL · SALES ANALYSIS</span></div>
+          <h3>Coffee Sales Analysis</h3>
+          <p>Sales dashboard project exploring coffee sales performance and presenting key business metrics in an accessible reporting view.</p>
+          <div class="tags"><span class="tag">Excel</span><span class="tag">Dashboard</span><span class="tag">Sales Analytics</span></div>
+          <a class="project-link" href="https://github.com/shivambaliyan-sudo/Coffee-Sales-Analysis-Dashboard-Excel" target="_blank" rel="noreferrer">View repository ↗</a>
+        </article>
+        <article class="panel project reveal">
+          <div class="project-top"><span class="project-icon">▦</span><span class="date">POWER BI · HR</span></div>
+          <h3>HR Analytics Dashboard</h3>
+          <p>Dashboard project designed to organize HR data and make workforce-related reporting easier to explore.</p>
+          <div class="tags"><span class="tag">Power BI</span><span class="tag">SQL</span><span class="tag">HR Analytics</span></div>
+          <a class="project-link" href="https://github.com/shivambaliyan-sudo/HR-Analysis-Dashboard--Power-Bi" target="_blank" rel="noreferrer">View repository ↗</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="certifications">
+    <div class="wrap">
+      <div class="section-head reveal"><div><div class="eyebrow">05 / LEARNING</div><h2>Certifications & development.</h2></div><p class="section-desc">Continuous learning alongside practical experience.</p></div>
+      <div class="certs">
+        <article class="panel cert reveal"><div><h3>Data Analytics Course</h3><p>PW Skills · Certificate</p></div><a href="https://pwskills.com/learn/certificate/6e5358e4-4ac3-4354-b6d3-c95f3a1923c4/" target="_blank" rel="noreferrer">View certificate ↗</a></article>
+        <article class="panel cert reveal"><div><h3>Data Analytics: Extending and Applying Core Knowledge</h3><p>LinkedIn Learning</p></div><a href="https://www.linkedin.com/learning/" target="_blank" rel="noreferrer">LinkedIn Learning ↗</a></article>
+        <article class="panel cert learning reveal"><div><div><h3>McKinsey Forward Program</h3><p>Professional development · In progress</p></div></div><span class="date">IN PROGRESS</span></article>
+      </div>
+      <p class="note">Additional completed certifications can be added with their exact names and verification links.</p>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="section-head reveal"><div><div class="eyebrow">06 / CONTACT</div><h2>Let's talk about data.</h2></div><p class="section-desc">Interested in analytics, BI and business-facing opportunities. Feel free to reach out.</p></div>
+      <div class="contact">
+        <div class="panel contact-card reveal"><h3>Have a role or project in mind?</h3><p>I'm open to connecting with recruiters, analytics teams and people working on data-driven products and business problems.</p><a class="btn btn-primary" href="mailto:shivam.baliyan.2024@gmail.com">Send me an email ↗</a></div>
+        <div class="contact-links reveal">
+          <a class="contact-link" href="mailto:shivam.baliyan.2024@gmail.com"><span>Email</span><b>shivam.baliyan.2024@gmail.com ↗</b></a>
+          <a class="contact-link" href="https://www.linkedin.com/in/shivambaliyan7455/" target="_blank" rel="noreferrer"><span>LinkedIn</span><b>Connect with me ↗</b></a>
+          <a class="contact-link" href="https://github.com/shivambaliyan-sudo" target="_blank" rel="noreferrer"><span>GitHub</span><b>Explore repositories ↗</b></a>
+          <a class="contact-link" href="tel:+917455076928"><span>Phone</span><b>+91 74550 76928 ↗</b></a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap footer-inner"><span>© <span id="year"></span> Shivam Baliyan. Built with care.</span><span>Data · Business · Intelligence</span></div></footer>
+<script>
+  const menuBtn=document.getElementById('menuBtn');
+  const navLinks=document.getElementById('navLinks');
+  menuBtn.addEventListener('click',()=>{const open=navLinks.classList.toggle('open');menuBtn.setAttribute('aria-expanded',String(open));});
+  navLinks.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{navLinks.classList.remove('open');menuBtn.setAttribute('aria-expanded','false');}));
+  document.getElementById('year').textContent=new Date().getFullYear();
+  const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('visible');observer.unobserve(entry.target);}}),{threshold:.08});
+  document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+</script>
 </body>
-
 </html>
